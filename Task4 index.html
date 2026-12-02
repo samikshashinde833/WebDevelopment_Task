@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Full Project</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <nav>
+        <h2>My Portfolio</h2>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#todo">To-Do</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    
+    <header class="hero">
+        <h1>Hello, I'm Samiksha!</h1>
+        <p>B.Sc. Computer Science Student </p>
+        <a href="#projects" class="btn">View Projects</a>
+    </header>
+
+    
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p class="about-text">
+            I am a Computer Science student interested in technology,
+            web development and data analytics. I enjoy learning new
+            skills and building creative projects.
+        </p>
+    </section>
+
+    
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>A website to showcase my skills and projects.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>To-Do List</h3>
+                <p>A task management app using Local Storage.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Product Listing</h3>
+                <p>A page with product filtering and sorting.</p>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section id="todo">
+        <h2>My To-Do List</h2>
+
+        <div class="todo-box">
+
+            <div class="todo-input">
+                <input type="text" id="taskInput"
+                       placeholder="Enter your task">
+
+                <button onclick="addTask()">Add Task</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+    </section>
+
+    
+    <section id="products">
+        <h2>Product Listing</h2>
+
+        <div class="filters">
+
+            <select id="categoryFilter" onchange="filterProducts()">
+                <option value="all">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="fashion">Fashion</option>
+                <option value="accessories">Accessories</option>
+            </select>
+
+            <input type="number" id="priceFilter"
+                   placeholder="Maximum price"
+                   min="0"
+                   oninput="filterProducts()">
+
+            <select id="sortFilter" onchange="filterProducts()">
+                <option value="default">Sort Products</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="rating">Rating: High to Low</option>
+            </select>
+
+        </div>
+
+        <div class="product-container" id="productContainer"></div>
+    </section>
+
+   
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form class="contact-form" onsubmit="sendMessage(event)">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </section>
+
+    
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
